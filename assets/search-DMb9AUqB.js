@@ -1,0 +1,2 @@
+function e(...e){return e.join(`
+`).toLowerCase().replaceAll(`ё`,`е`).replace(/(\d)[ \t\u00a0\u202f]+(?=\d{3}(?!\d))/g,`$1`)}function t(t){let n=e(t).trim();return n?[...new Set(n.split(/\s+/))]:[]}function n(e,t){return t.every(t=>e.includes(t))}export{t as n,e as r,n as t};
