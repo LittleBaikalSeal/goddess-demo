@@ -1,1 +1,0 @@
-import{i as e}from"./jsx-runtime-DHXBON9B.js";import{n as t}from"./Promotions-nTg9_ya4.js";var n=e({Promotions:()=>t});export{n as t};

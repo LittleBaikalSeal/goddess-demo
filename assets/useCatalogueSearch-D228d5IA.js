@@ -1,1 +1,0 @@
-import{n as e}from"./jsx-runtime-DHXBON9B.js";import{d as t}from"./validation-DblfnWuc.js";var n=e();function r(e){let[r,i]=(0,n.useState)(``),[a,o]=(0,n.useState)(),[s,c]=(0,n.useState)(``),l=t(r);return{query:r,terms:l,category:l.length?s:a??e,setQuery(e){i(e),e.trim()||c(``)},setCategory(e){l.length?c(e===s?``:e):o(e)}}}export{r as t};
