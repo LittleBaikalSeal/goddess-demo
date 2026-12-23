@@ -1,1 +1,0 @@
-import{t as e}from"./demo-BkVt4Su7.js";import{t}from"./jsx-runtime-Dw_NFuYc.js";var n=t();function r({dark:t,className:r,...i}){let a=[`interior-button button-feedback`,t&&`interior-button-dark button-feedback-dark`,r].filter(Boolean).join(` `);return(0,n.jsx)(e,{...i,className:a})}export{r as t};

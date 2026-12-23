@@ -1,0 +1,1 @@
+var e=`/goddess-demo/assets/acne-treatment-DF7VymXM.webp`;export{e as t};

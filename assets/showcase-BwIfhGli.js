@@ -1,0 +1,1 @@
+import{i as e}from"./jsx-runtime-DHXBON9B.js";import{t}from"./Articles-Rhy0i5qL.js";var n=e({Articles:()=>t});export{n as t};

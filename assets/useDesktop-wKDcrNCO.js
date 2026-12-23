@@ -1,0 +1,1 @@
+import{n as e}from"./jsx-runtime-DHXBON9B.js";var t=e(),n=window.matchMedia(`(min-width: 960px)`);function r(e){return n.addEventListener(`change`,e),()=>n.removeEventListener(`change`,e)}function i(){return(0,t.useSyncExternalStore)(r,()=>n.matches)}export{i as t};
